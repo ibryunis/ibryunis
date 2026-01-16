@@ -27,6 +27,4 @@ Alongside technical development, I naturally take on **leadership roles** in tea
 - Develop efficient, maintainable software  
 - Combine theory, implementation, and leadership in real-world projects
 
----
 
-Feel free to explore my repositories and follow my progress.
