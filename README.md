@@ -1,6 +1,6 @@
 ## Hey there 👋
 
-I'm **Yunis**, a **second-year Applied Computer Science student** at **Saxion**.
+I'm **Yunis**, a **second-year Applied Computer Science student**.
 
 I’m particularly interested in **computer science fundamentals**, including **Discrete Mathematics** and **Digital Signal Processing (DSP)**, and the theoretical concepts that underpin software and systems. 
 
