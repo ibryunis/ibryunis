@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**ibryunis/ibryunis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Yunis**, a **second-year Applied Computer Science student** at **Saxion University of Applied Sciences**.
 
-Here are some ideas to get you started:
+I’m particularly interested in **computer science fundamentals**, including **Discrete Mathematics** and **Digital Signal Processing (DSP)**, and the theoretical concepts that underpin software and systems. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Alongside technical development, I naturally take on **leadership roles** in team-based settings, contributing to planning, coordination, and problem-solving within group projects.
+
+### 🛠 Technical Skills
+- **Programming Languages:** C, C++, C#, Python  
+- **Tools & Technologies:** Git, GitHub, VS Code, MATLAB  
+- **Design Tools:** CAD (Computer-Aided Design)  
+- **Core Concepts:** Object-Oriented Programming, Data Structures, Algorithms
+
+### 🧠 Strengths
+- Analytical and structured problem solving  
+- Strong interest in theoretical and foundational CS topics  
+- Team leadership and collaboration in project environments
+
+### 📚 Current Focus
+- Applied Computer Science coursework (Year 2)  
+- Discrete Mathematics and Digital Signal Processing  
+- Applying theory through practical programming and team projects
+
+### 🎯 Goals
+- Build a strong foundation in computer science  
+- Develop efficient, maintainable software  
+- Combine theory, implementation, and leadership in real-world projects
+
+---
+
+Feel free to explore my repositories and follow my progress.
